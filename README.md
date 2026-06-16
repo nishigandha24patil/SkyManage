@@ -1,5 +1,5 @@
 # Airlines-Management-System---DBMS-Project
-# Author - Nishigandha Patil
+<h2>Author - Nishigandha Patil</h2>
 <p>
   <h3>Built Using:</h3>
   <p>
