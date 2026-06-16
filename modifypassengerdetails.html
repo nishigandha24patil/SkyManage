@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyManage - Modify Booking</title>
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+    <nav class="navbar container">
+        <a href="index.html" class="brand">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="var(--primary)">
+                <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+            </svg>
+            SkyManage Hub
+        </a>
+        <ul>
+            <li><a href="passengerchoice.html">Portal</a></li>
+            <li><a href="searchflight.php">Search Flights</a></li>
+        </ul>
+    </nav>
+
+    <div class="container mt-2" style="display:flex; justify-content:center; padding-top: 50px;">
+        <div class="card" style="width: 100%; max-width: 500px;">
+            <h2 class="mb-2 text-center" style="font-size:24px;">Modify Booking</h2>
+            <p class="text-center" style="color:var(--text-muted); margin-bottom:30px;">Enter your details to retrieve and update your passenger profile.</p>
+            
+            <form action="modifypassengerdetailsview.php" method="POST">
+                <div class="form-group">
+                    <label>Passport Number</label>
+                    <input type="text" name="passportno" class="form-control" placeholder="ID Number" required>
+                </div>
+                <div class="form-group">
+                    <label>Ticket Number</label>
+                    <input type="text" name="ticketnumber" class="form-control" placeholder="Ticket Code" required>
+                </div>
+                
+                <div class="text-center mt-2">
+                    <button type="submit" name="submit" class="btn btn-primary" style="width: 100%;">Find Booking</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

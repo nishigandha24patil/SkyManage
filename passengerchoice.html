@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyManage - Passenger Portal</title>
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+    <nav class="navbar container">
+        <a href="index.html" class="brand">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="var(--primary)">
+                <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+            </svg>
+            SkyManage Hub
+        </a>
+        <ul>
+            <li><a href="passengerchoice.html" class="active">Portal</a></li>
+            <li><a href="index.html">Home</a></li>
+        </ul>
+    </nav>
+
+    <div class="container mt-2">
+        <div style="display:flex; justify-content:space-between; align-items:center" class="mb-2">
+            <div>
+                <h1 style="font-size:32px">Passenger Portal</h1>
+                <p style="color:var(--text-muted)">Book flights, review tickets, and manage your journey.</p>
+            </div>
+            <a href="searchflight.php" class="btn btn-primary">Book New Flight</a>
+        </div>
+
+        <div class="dashboard-grid mt-2">
+            <div class="card text-center" style="cursor:pointer;" onclick="window.location='searchflight.php'">
+                <h3 style="font-size:30px; margin-bottom:15px">✈️</h3>
+                <h3>Find a Flight</h3>
+                <p class="mt-2" style="font-size:13px; color:#888;">Search and book tickets to hundreds of destinations worldwide.</p>
+                <div class="mt-2"><span class="btn btn-outline" style="padding: 8px 15px; font-size: 13px;">Search Flights</span></div>
+            </div>
+            <div class="card text-center" style="cursor:pointer;" onclick="window.location='reviewticket.php'">
+                <h3 style="font-size:30px; margin-bottom:15px">🎫</h3>
+                <h3>Review Ticket</h3>
+                <p class="mt-2" style="font-size:13px; color:#888;">Preview your booked e-tickets and boarding passes securely.</p>
+                <div class="mt-2"><span class="btn btn-outline" style="padding: 8px 15px; font-size: 13px;">View Tickets</span></div>
+            </div>
+            <div class="card text-center" style="cursor:pointer;" onclick="window.location='modifypassengerdetails.html'">
+                <h3 style="font-size:30px; margin-bottom:15px">⚙️</h3>
+                <h3>Manage Booking</h3>
+                <p class="mt-2" style="font-size:13px; color:#888;">Update your personal details, contact info, or make cancellations.</p>
+                <div class="mt-2"><span class="btn btn-outline" style="padding: 8px 15px; font-size: 13px;">Update Details</span></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
